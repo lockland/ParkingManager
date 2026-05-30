@@ -1,0 +1,8 @@
+build/
+bin/
+*.o
+parking
+*.exe
+*.obj
+clientes.bin
+sistema.bin
